@@ -1,0 +1,31 @@
+*{
+    direction: ltr;
+    box-sizing: border-box;
+    margin: 0;
+}
+nav{
+    background-color: #333333;
+    padding: 20px;
+}
+nav>ul{
+    margin: 0;
+    padding: 0;
+}
+
+nav>ul>li{
+    list-style: none;
+}
+nav>ul>li>a{
+    text-decoration: none;
+    text-align: center;
+    padding: 14px 20px;
+    display: block;
+    color: white;
+    background-color: #333333;
+}
+nav>ul>li>a.active{
+    background-color: #04a96d;
+}
+nav>ul>li>a:hover{
+    background-color:#555;
+}
